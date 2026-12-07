@@ -1,0 +1,36 @@
+{
+  "name": "slack-agent-surface",
+  "version": "0.1.0",
+  "description": "Deterministic Block Kit validator, pre-sink interaction firewall, native agents.sessions.* lifecycle helpers, screen-reader accessibility guard, and HITL approval routing for Slack AI agents.",
+  "license": "MIT",
+  "author": "Mark Lerner",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "demo": "tsx examples/demo.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vitest": "^4.1.3"
+  }
+}
