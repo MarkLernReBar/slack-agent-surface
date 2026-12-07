@@ -149,23 +149,19 @@ pnpm demo
 <!-- PORTFOLIO_STACK_START -->
 ## Part of the Proof-Carrying Agents stack
 
-This repository is one layer of a modular open-source stack for auditable AI agents published under [`MarkLernReBar`](https://github.com/MarkLernReBar).
+This repository belongs to **Layer 2. Zero-secret security, streams, and verified actions** in Mark Lerner's open-source [Proof-Carrying Agents portfolio](https://github.com/MarkLernReBar). Every repository replaces prompt guesswork with a mechanical check you can verify offline.
 
-| Layer | Repository | Mechanical guarantee |
-| --- | --- | --- |
-| Tool refusals | [tool-refusal-boundary](https://github.com/MarkLernReBar/tool-refusal-boundary) | Blocks secret-shaped tool inputs before parsing and formats validation refusals by type and size only with zero echoed bytes. |
-| Slack runtime | [slack-agent-surface](https://github.com/MarkLernReBar/slack-agent-surface) | Catches Slack's 8 silent Block Kit HTTP 400 traps, blocks mobile double-tap HITL races, and manages native `agents.sessions.*` lifecycles. |
-| Web evidence | [evidence-web](https://github.com/MarkLernReBar/evidence-web) | Separates "the page said no" from "the page was never read" across SSRF redirects, 200 CAPTCHAs, engine shedding, and unhydrated JS shells. |
-| Typed decisions | [decision-spec](https://github.com/MarkLernReBar/decision-spec) | Makes hallucinated citations unrepresentable via selection over generation, probability-mass scoring, abstention, and conformal calibration. |
-| Mail identity | [mail-oracle](https://github.com/MarkLernReBar/mail-oracle) | Stops blind email guessing with async RFC 1035 DNS, RFC 7505 Null-MX fail-open, a 4-tier Rosetta Stone lattice, and zero-false-verified receipts. |
-| OSINT procedures | [measured-osint-skills](https://github.com/MarkLernReBar/measured-osint-skills) | Encodes holdout-measured website binding, email pattern recovery, identity resolution, and retrieval refusal contracts as portable `SKILL.md` modules. |
-| Tool security | [mcp-grant-proxy](https://github.com/MarkLernReBar/mcp-grant-proxy) | Enforces zero-secret stdio MCP isolation with single-use HMAC-SHA256 grants, redacted Run Capsules, and turn byte budgets. |
-| Replay audit | [agui-replay-ledger](https://github.com/MarkLernReBar/agui-replay-ledger) | Binds AG-UI streams to tamper-evident hash-chained ledgers, HMAC replay cursors, and strict filesystem permission profiles. |
-| Agent evals | [agent-behavior-eval](https://github.com/MarkLernReBar/agent-behavior-eval) | Runs paired A/B workspace evaluations with negative controls, strict metric parsing, and null-replay calibration. |
-| Capacity math | [survive-cap](https://github.com/MarkLernReBar/survive-cap) | Projects right-censored Kaplan-Meier survival capacity with fail-closed SHA-256 snapshot commits. |
-| Repo invariants | [arch-check](https://github.com/MarkLernReBar/arch-check) | Enforces AST import boundaries, repo-verified YAML claim linting, and silent-exception blocks in CI. |
-| Transactional effects | [django-tenant-outbox](https://github.com/MarkLernReBar/django-tenant-outbox) | Guarantees effect-once tenant-scoped side effects with pre-effect authority validators and DLQ reconciliation. |
-| Cron gating | [bb-change-gate](https://github.com/MarkLernReBar/bb-change-gate) | Skips unchanged agent cron ticks at zero LLM cost using `flock`-locked SHA-256 hashing and mutation coalescing. |
+| Repository | Mechanical guarantee |
+| --- | --- |
+| [mcp-grant-proxy](https://github.com/MarkLernReBar/mcp-grant-proxy) | Zero-secret multi-tenant stdio MCP proxy with single-use HMAC grants |
+| [tool-refusal-boundary](https://github.com/MarkLernReBar/tool-refusal-boundary) | Zero-echo structural tool validation refusals and Unicode 15.1 secret admission |
+| [agui-replay-ledger](https://github.com/MarkLernReBar/agui-replay-ledger) | HMAC-signed resume cursors and hash-chained SQLite AG-UI stream ledger |
+| [django-tenant-outbox](https://github.com/MarkLernReBar/django-tenant-outbox) | Multi-tenant Django outbox with pre-effect authority and two-phase idempotency |
+| [verified-agent-actions](https://github.com/MarkLernReBar/verified-agent-actions) | SHA-256 pinned approved copy and closed-loop destination readback verification |
+| **slack-agent-surface** (this repo) | Zero-dep TypeScript Slack Block Kit validator, double-tap firewall, and session streaming |
+| [scene-cue-video](https://github.com/MarkLernReBar/scene-cue-video) | Contract-bound narrated video scene prop resolver and TTS cue alignment |
+
+Explore all 6 layers and the complete architecture map on the [MarkLernReBar profile](https://github.com/MarkLernReBar).
 <!-- PORTFOLIO_STACK_END -->
 
 ## License
